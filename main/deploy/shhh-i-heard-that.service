@@ -1,0 +1,17 @@
+[Unit]
+Description=Privacy-friendly edge acoustic alert
+# 不依賴 network-online：斷網時仍要偵測並寫入 events.csv
+After=sound.target
+StartLimitIntervalSec=0
+
+[Service]
+User=pi15
+WorkingDirectory=/home/pi15/shhh-i-heard-that
+EnvironmentFile=/etc/shhh-i-heard-that.env
+ExecStart=/home/pi15/shhh-i-heard-that/.venv/bin/python monitor.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+# 量測精確率與召回率專用：冷卻縮短，否則重複播放會被冷卻擋掉。平時勿用。
+
+[thresholds]
+smoke_alarm = 0.30
+glass_break = 0.30
+scream = 0.40
+explosion = 0.40
+baby_cry = 0.40
+doorbell = 0.30
+dog_bark = 0.40
+
+[cooldown]         # 秒
+L3 = 5
+L2 = 5
+L1 = 5

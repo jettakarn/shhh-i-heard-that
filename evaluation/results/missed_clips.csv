@@ -1,0 +1,44 @@
+event,clip,best_target_score,reason,top3_when_loudest,title
+煙霧/火警警報,smoke_alarm_02,0.02,never,Siren 0.74 / Police car (siren) 0.74 / Alarm 0.74,fire alarm.wav
+煙霧/火警警報,smoke_alarm_03,0.11,never,Music 0.85 / Synthesizer 0.33 / Keyboard (musical) 0.20,Fire alarm
+煙霧/火警警報,smoke_alarm_04,0.41,run,"Vehicle horn, car horn, honking 0.67 / Alarm 0.33 / Fire alarm 0.33",Fire Alarm.wav
+玻璃破碎,glass_break_02,0.00,never,"Cap gun 0.59 / Chop 0.50 / Gunshot, gunfire 0.41",4-212698-A-39.wav
+玻璃破碎,glass_break_09,0.15,never,"Glass 0.26 / Whoosh, swoosh, swish 0.20 / Breaking 0.15",4-204119-A-39.wav
+玻璃破碎,glass_break_16,0.11,never,Coin (dropping) 0.33 / Glass 0.33 / Breaking 0.26,5-221529-A-39.wav
+玻璃破碎,glass_break_17,0.11,never,Breaking 0.41 / Crack 0.41 / Crackle 0.41,2-106881-A-39.wav
+玻璃破碎,glass_break_19,0.06,never,"Speech 0.41 / Sound effect 0.20 / Whoosh, swoosh, swish 0.20",4-204123-A-39.wav
+尖叫,scream_00,0.33,never,Speech 0.33 / Screaming 0.33 / Children shouting 0.15,class scream.wav
+尖叫,scream_01,0.33,never,"Neigh, whinny 0.41 / Thump, thud 0.41 / Explosion 0.41","halloween - running up steps, door slam & scream"
+尖叫,scream_02,0.11,never,Speech 0.59 / Groan 0.50 / Screaming 0.11,Man Screaming III
+尖叫,scream_03,0.20,never,"Domestic animals, pets 0.59 / Animal 0.50 / Frog 0.41",Loud scream.mp3
+尖叫,scream_07,0.20,never,Crow 0.85 / Caw 0.74 / Bird 0.50,Cartoon Scream 1.wav
+尖叫,scream_08,0.15,never,Explosion 0.98 / Fireworks 0.97 / Firecracker 0.15,rocket report and scream.wav
+尖叫,scream_09,0.33,never,"Screaming 0.33 / Animal 0.15 / Crying, sobbing 0.11",Boy screaming like a girl
+尖叫,scream_10,0.33,never,Whistle 0.74 / Whistling 0.74 / Alarm 0.50,My_son_scream.mp3
+尖叫,scream_12,0.26,never,Sigh 0.33 / Gasp 0.33 / Screaming 0.26,Scream!!!
+尖叫,scream_16,0.20,never,"Speech 0.33 / Screaming 0.20 / Domestic animals, pets 0.20",woman_scream.wav
+爆裂聲,explosion_00,0.20,never,Wind noise (microphone) 0.41 / Wind 0.41 / Rumble 0.20,Huge Explosion.wav
+爆裂聲,explosion_02,0.08,never,"Whoosh, swoosh, swish 0.59 / Arrow 0.59 / Door 0.41",Explosion 14c
+爆裂聲,explosion_03,0.33,never,"Explosion 0.33 / Eruption 0.33 / Burst, pop 0.33",explosion10.wav
+爆裂聲,explosion_10,0.02,never,Music 0.59 / Timpani 0.26 / Drum 0.20,explosion04.wav
+爆裂聲,explosion_12,0.33,never,Music 0.50 / Explosion 0.33 / Vehicle 0.20,Explosion_4.ogg
+爆裂聲,explosion_16,0.20,never,"Arrow 0.33 / Whoosh, swoosh, swish 0.33 / Wind 0.26",explosion11.wav
+嬰兒哭聲,baby_cry_02,0.11,never,Laughter 0.50 / Speech 0.33 / Bathtub (filling or washing) 0.26,5-198411-B-20.wav
+嬰兒哭聲,baby_cry_04,0.20,never,Caterwaul 0.59 / Cat 0.50 / Speech 0.41,1-187207-A-20.wav
+嬰兒哭聲,baby_cry_06,0.74,run,Goat 0.59 / Animal 0.50 / Child singing 0.50,1-211527-A-20.wav
+嬰兒哭聲,baby_cry_14,0.67,run,"Laughter 0.92 / Crying, sobbing 0.80 / Baby cry, infant cry 0.67",4-59579-B-20.wav
+門鈴,doorbell_00,0.03,never,Hammer 0.67 / Clang 0.50 / Ding 0.50,doorbell.wav
+門鈴,doorbell_01,0.02,never,Bell 0.92 / Music 0.80 / Musical instrument 0.50,Doorbell Pull with pull Store Bell 06.wav
+門鈴,doorbell_04,0.01,never,Cowbell 0.89 / Music 0.59 / Vibraphone 0.26,Doorbell D
+門鈴,doorbell_05,0.00,never,Music 0.98 / Guitar 0.50 / Plucked string instrument 0.50,large_doorbell.wav
+門鈴,doorbell_06,0.06,never,Music 0.20 / Ding 0.20 / Percussion 0.15,Doorbell Pull pull back Store Bell 02.wav
+門鈴,doorbell_09,0.11,never,Music 0.41 / Musical instrument 0.33 / Mallet percussion 0.26,DoorBell4.wav
+門鈴,doorbell_10,0.03,never,Telephone 0.80 / Telephone bell ringing 0.74 / Bell 0.50,Doorbell Pull pull back Store Bell 01.wav
+門鈴,doorbell_11,0.15,never,Music 0.97 / Mallet percussion 0.80 / Vibraphone 0.67,Doorbell A#
+門鈴,doorbell_14,0.08,never,Music 0.59 / Musical instrument 0.33 / Bell 0.26,DoorBell7.wav
+門鈴,doorbell_15,0.15,never,Bell 0.67 / Telephone 0.41 / Ding 0.33,FX_Doorbell Pull without pull Store Bell 03.wav
+門鈴,doorbell_17,0.11,never,Bicycle bell 0.74 / Telephone 0.67 / Alarm 0.59,Doorbell9.wav
+門鈴,doorbell_18,0.04,never,Cowbell 0.89 / Music 0.74 / Mallet percussion 0.41,Doorbell C#
+門鈴,doorbell_19,0.02,never,Bird 0.26 / Wild animals 0.26 / Buzzer 0.26,Doorbell
+狗吠,dog_bark_07,0.50,run,"Animal 0.98 / Domestic animals, pets 0.94 / Dog 0.92",5-9032-A-0.wav
+狗吠,dog_bark_19,0.33,never,"Animal 0.80 / Domestic animals, pets 0.80 / Dog 0.80",3-157695-A-0.wav

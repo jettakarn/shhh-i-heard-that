@@ -1,0 +1,15 @@
+# Local only: reports, private notes, student IDs, network details
+portal/
+Professor.md
+docs/report.html
+docs/raspberry_pi_info.md
+
+# Third-party audio. Sources and licenses are in each sources.csv
+evaluation/audio*/*.wav
+
+# Secrets and runtime output
+*.env
+.venv/
+__pycache__/
+runs/
+events.csv

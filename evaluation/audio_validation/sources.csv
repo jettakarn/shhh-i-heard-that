@@ -1,0 +1,441 @@
+file,label,url,source,title,license
+scream_00.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/271242.wav,FSD50K,Cartoon Angry Woman Scream,http://creativecommons.org/publicdomain/zero/1.0/
+scream_01.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219661.wav,FSD50K,girls screaming.wav,http://creativecommons.org/publicdomain/zero/1.0/
+scream_02.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219858.wav,FSD50K,Scream 01,http://creativecommons.org/licenses/by/3.0/
+scream_03.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/110142.wav,FSD50K,Scary scream 4.wav,http://creativecommons.org/publicdomain/zero/1.0/
+scream_04.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/343974.wav,FSD50K,squee scream.wav,http://creativecommons.org/publicdomain/zero/1.0/
+scream_05.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/145801.wav,FSD50K,kids screaming 2.wav,http://creativecommons.org/licenses/by/3.0/
+scream_06.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/433735.wav,FSD50K,TiffanyMarzVO_Shrieker_Screeching_Screaming_Nazgul_Demon_Voice.wav,http://creativecommons.org/publicdomain/zero/1.0/
+scream_07.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/321230.wav,FSD50K,Screamer Test,http://creativecommons.org/publicdomain/zero/1.0/
+scream_08.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/273151.wav,FSD50K,child scream1,http://creativecommons.org/licenses/by/3.0/
+scream_09.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/166154.wav,FSD50K,Scream_high.wav,http://creativecommons.org/publicdomain/zero/1.0/
+scream_10.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/166621.wav,FSD50K,Child's scream 4,http://creativecommons.org/licenses/by/3.0/
+scream_11.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/393918.wav,FSD50K,Kid scream Audioversum Innsbruck 03.wav,http://creativecommons.org/licenses/by-nc/3.0/
+scream_12.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/169811.wav,FSD50K,Female scream 02,http://creativecommons.org/publicdomain/zero/1.0/
+scream_13.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/125131.wav,FSD50K,cell_scream_low.aif,http://creativecommons.org/licenses/by/3.0/
+scream_14.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/264918.wav,FSD50K,Terrified Screams - young lady,http://creativecommons.org/licenses/by/3.0/
+scream_15.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/59586.wav,FSD50K,busridetoairportscream.mp3,http://creativecommons.org/licenses/by/3.0/
+scream_16.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219815.wav,FSD50K,effort scream.wav,http://creativecommons.org/publicdomain/zero/1.0/
+scream_17.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/104038.wav,FSD50K,Scream_ooa-1.aif,http://creativecommons.org/publicdomain/zero/1.0/
+scream_18.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/239592.wav,FSD50K,girlsscream_01.wav,http://creativecommons.org/licenses/by/3.0/
+scream_19.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/261853.wav,FSD50K,A Scream.wav,http://creativecommons.org/licenses/by/3.0/
+scream_20.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/220619.wav,FSD50K,Scream 02,http://creativecommons.org/licenses/by/3.0/
+scream_21.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219871.wav,FSD50K,high pitch horror scream.mp3,http://creativecommons.org/licenses/by/3.0/
+scream_22.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/351628.wav,FSD50K,scream #2.wav,http://creativecommons.org/licenses/by-nc/3.0/
+scream_23.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219658.wav,FSD50K,Little Girl Scream,http://creativecommons.org/publicdomain/zero/1.0/
+scream_24.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/420015.wav,FSD50K,crit - Shout - scream,http://creativecommons.org/publicdomain/zero/1.0/
+scream_25.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/169810.wav,FSD50K,Female scream 01,http://creativecommons.org/publicdomain/zero/1.0/
+scream_26.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/220291.wav,FSD50K,screaming_male_horror.mp3,http://creativecommons.org/licenses/by/3.0/
+scream_27.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/402861.wav,FSD50K,Gurgled Scream,http://creativecommons.org/publicdomain/zero/1.0/
+scream_28.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/166619.wav,FSD50K,Child's scream 2,http://creativecommons.org/licenses/by/3.0/
+scream_29.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/222534.wav,FSD50K,Strange Male Scream,http://creativecommons.org/licenses/by/3.0/
+scream_30.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/30279.wav,FSD50K,scream_group_women.aif,http://creativecommons.org/licenses/by/3.0/
+scream_31.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/343879.wav,FSD50K,"big scream, big gasp.wav",http://creativecommons.org/publicdomain/zero/1.0/
+scream_32.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/381893.wav,FSD50K,Scary Woman Scream,http://creativecommons.org/licenses/by/3.0/
+scream_33.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/368824.wav,FSD50K,man screaming HEY breaking voice.wav,http://creativecommons.org/licenses/by/3.0/
+scream_34.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/180300.wav,FSD50K,Male Inhale scream 5,http://creativecommons.org/licenses/by/3.0/
+scream_35.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/104028.wav,FSD50K,Scream1_Short.aif,http://creativecommons.org/publicdomain/zero/1.0/
+scream_36.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/344029.wav,FSD50K,cracky scream.wav,http://creativecommons.org/publicdomain/zero/1.0/
+scream_37.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/328003.wav,FSD50K,Scream 1.wav,http://creativecommons.org/licenses/by/3.0/
+scream_38.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/178410.wav,FSD50K,Screams of Frustration,http://creativecommons.org/licenses/by/3.0/
+scream_39.wav,scream,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/67324.wav,FSD50K,00730 reedy folk scream.wav,http://creativecommons.org/licenses/by-nc/3.0/
+glass_break_00.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/161309.wav,FSD50K,Bottle breaking.aif,http://creativecommons.org/licenses/by/3.0/
+glass_break_01.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/177959.wav,FSD50K,CrashingMetalAndGlass.wav,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_02.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/115922.wav,FSD50K,"Glass Breaking, Peaked mic, distortion.wav",http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_03.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/204143.wav,FSD50K,glass05-proc.flac,http://creativecommons.org/licenses/by/3.0/
+glass_break_04.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/360410.wav,FSD50K,Neon bulb breaking on the ground.wav,http://creativecommons.org/licenses/by-nc/3.0/
+glass_break_05.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/77530.wav,FSD50K,Glass Crush 3.wav,http://creativecommons.org/licenses/by-nc/3.0/
+glass_break_06.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/84702.wav,FSD50K,"Bottle, Breaking.wav",http://creativecommons.org/licenses/by/3.0/
+glass_break_07.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/390707.wav,FSD50K,Breaking Glass 13.mp3,http://creativecommons.org/licenses/by/3.0/
+glass_break_08.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/204115.wav,FSD50K,glass01.flac,http://creativecommons.org/licenses/by/3.0/
+glass_break_09.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/216280.wav,FSD50K,Breaking_Glass_21.wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_10.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/343756.wav,FSD50K,Glass_Smash.wav,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_11.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/179230.wav,FSD50K,Breaking glass 10,http://creativecommons.org/licenses/by/3.0/
+glass_break_12.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/179263.wav,FSD50K,Dropping glass shard 5,http://creativecommons.org/licenses/by/3.0/
+glass_break_13.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/98054.wav,FSD50K,wine bottle break 1.wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_14.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/368342.wav,FSD50K,Glass Hit (31).wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_15.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/164540.wav,FSD50K,Hammer and Bottle Smash FF198.aif,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_16.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219845.wav,FSD50K,Glass Shatter 2,http://creativecommons.org/licenses/by/3.0/
+glass_break_17.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/179227.wav,FSD50K,Breaking glass 3,http://creativecommons.org/licenses/by/3.0/
+glass_break_18.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/406256.wav,FSD50K,bottle break outside (pseudo-stereo edit),http://creativecommons.org/licenses/by/3.0/
+glass_break_19.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/368324.wav,FSD50K,Glass Hit (12).wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_20.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/164332.wav,FSD50K,Bottle Smashes Hammer Hits Finale FF231.aif,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_21.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/98378.wav,FSD50K,beer bottle break.wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_22.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/371786.wav,FSD50K,G8_breaking window.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_23.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/346173.wav,FSD50K,Glass Break 001.wav,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_24.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/434450.wav,FSD50K,Glass Smash 5,http://creativecommons.org/licenses/by/3.0/
+glass_break_25.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/378321.wav,FSD50K,broken_glass.wav,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_26.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/434444.wav,FSD50K,Glass Smash 13,http://creativecommons.org/licenses/by/3.0/
+glass_break_27.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/254721.wav,FSD50K,breaking window 001 141113_0451.wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_28.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/174750.wav,FSD50K,accidental glass breaking.aif,http://creativecommons.org/publicdomain/zero/1.0/
+glass_break_29.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/368328.wav,FSD50K,Glass Hit (16).wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_30.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/216294.wav,FSD50K,Breaking_Glass_07.wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_31.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/368355.wav,FSD50K,Glass Hit (4).wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_32.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/368352.wav,FSD50K,Glass Hit (27).wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_33.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/338694.wav,FSD50K,Glass bottle break.wav,http://creativecommons.org/licenses/by-nc/3.0/
+glass_break_34.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/216282.wav,FSD50K,Breaking_Glass_12.wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_35.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/30368.wav,FSD50K,Hostess Drops Glass.mp3,http://creativecommons.org/licenses/by/3.0/
+glass_break_36.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/362238.wav,FSD50K,"Pullo rikki / Bottle falls and breaks on the floor, splinters of glass chink, various",http://creativecommons.org/licenses/by/3.0/
+glass_break_37.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/344265.wav,FSD50K,"Glass Smash, Bottle, D.wav",http://creativecommons.org/licenses/by/3.0/
+glass_break_38.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/85168.wav,FSD50K,jf Glass Breaking.wav,http://creativecommons.org/licenses/by/3.0/
+glass_break_39.wav,glass_break,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/213160.wav,FSD50K,broken bottle-verre-05.wav,http://creativecommons.org/licenses/by-nc/3.0/
+speech_00.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/223280.wav,FSD50K,Dan River.wav,http://creativecommons.org/licenses/by/3.0/
+speech_01.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/30623.wav,FSD50K,do it now 2.wav,http://creativecommons.org/licenses/by/3.0/
+speech_02.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/203063.wav,FSD50K,18.WAV,http://creativecommons.org/publicdomain/zero/1.0/
+speech_03.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/198889.wav,FSD50K,Platform Announcer - 3,http://creativecommons.org/licenses/by/3.0/
+speech_04.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/189422.wav,FSD50K,spanish.insult.feminine_072.wav,http://creativecommons.org/licenses/by/3.0/
+speech_05.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/324783.wav,FSD50K,conversation.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_06.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/97355.wav,FSD50K,lets play ragtime band.wav,http://creativecommons.org/licenses/by/3.0/
+speech_07.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/99870.wav,FSD50K,jimmy bones.wav,http://creativecommons.org/licenses/by/3.0/
+speech_08.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/87379.wav,FSD50K,sinos nelson Recording 1.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_09.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/118607.wav,FSD50K,eating chips.WAV,http://creativecommons.org/publicdomain/zero/1.0/
+speech_10.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92938.wav,FSD50K,grannie.aif,http://creativecommons.org/licenses/by-nc/3.0/
+speech_11.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/24220.wav,FSD50K,derukugiwautareru.wav,http://creativecommons.org/licenses/by/3.0/
+speech_12.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/240674.wav,FSD50K,You have been denied,http://creativecommons.org/publicdomain/zero/1.0/
+speech_13.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/258371.wav,FSD50K,bolivar_my_mom.flac,http://creativecommons.org/licenses/by/3.0/
+speech_14.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92921.wav,FSD50K,broccoli.aif,http://creativecommons.org/licenses/by-nc/3.0/
+speech_15.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/122898.wav,FSD50K,crazy.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_16.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/72255.wav,FSD50K,how_do_i_find.wav,http://creativecommons.org/licenses/by/3.0/
+speech_17.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/330564.wav,FSD50K,some negative affirmation.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_18.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/400589.wav,FSD50K,Crowd shouting vissza,http://creativecommons.org/publicdomain/zero/1.0/
+speech_19.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/106436.wav,FSD50K,twenty two black even.wav,http://creativecommons.org/licenses/by/3.0/
+speech_20.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/416241.wav,FSD50K,Chirp.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_21.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/189366.wav,FSD50K,spanish.insult.feminine_009.wav,http://creativecommons.org/licenses/by/3.0/
+speech_22.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/100978.wav,FSD50K,45 RpM.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_23.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/174944.wav,FSD50K,Joana_01.wav,http://creativecommons.org/licenses/by/3.0/
+speech_24.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/217737.wav,FSD50K,week 6 - please I'm trying to help you.wav,http://creativecommons.org/licenses/by/3.0/
+speech_25.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/256342.wav,FSD50K,Robotic Droid Vocal Countdown 07,http://creativecommons.org/licenses/by/3.0/
+speech_26.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/254386.wav,FSD50K,Male Voice - Oh No,http://creativecommons.org/licenses/by-nc/3.0/
+speech_27.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/416701.wav,FSD50K,Baby Language - Two.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_28.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/115523.wav,FSD50K,compilation 01.wav,http://creativecommons.org/licenses/by/3.0/
+speech_29.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/16197.wav,FSD50K,in.a.bar2.wav,http://creativecommons.org/licenses/by-nc/3.0/
+speech_30.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/145362.wav,FSD50K,KleAudio_CrackingBone3_msST.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_31.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/236605.wav,FSD50K,C-eggos.aif,http://creativecommons.org/licenses/by/3.0/
+speech_32.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/125125.wav,FSD50K,ansage Alexanderplatz.wav,http://creativecommons.org/licenses/by/3.0/
+speech_33.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/416640.wav,FSD50K,Baby Gibberish 33.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_34.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/77451.wav,FSD50K,baby24.wav,http://creativecommons.org/licenses/by-nc/3.0/
+speech_35.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/93876.wav,FSD50K,multiply.aiff,http://creativecommons.org/licenses/by/3.0/
+speech_36.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/365634.wav,FSD50K,Gun Pew Pew Two,http://creativecommons.org/publicdomain/zero/1.0/
+speech_37.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/100984.wav,FSD50K,Backward-01.wav,http://creativecommons.org/publicdomain/zero/1.0/
+speech_38.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/86568.wav,FSD50K,tilburg_kusjes_doeidoei.wav,http://creativecommons.org/licenses/by/3.0/
+speech_39.wav,speech,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/249723.wav,FSD50K,fuck i'm drunk.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_00.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92972.wav,FSD50K,yoghurt.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_01.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/367441.wav,FSD50K,train.wav,http://creativecommons.org/publicdomain/zero/1.0/
+kids_02.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92923.wav,FSD50K,carpark.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_03.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/60878.wav,FSD50K,petarda_i_razgovor_u_pozadini.wav,http://creativecommons.org/licenses/sampling+/1.0/
+kids_04.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/63341.wav,FSD50K,charlotte_schnecke.wav,http://creativecommons.org/licenses/by/3.0/
+kids_05.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/63335.wav,FSD50K,charlotte_ente.wav,http://creativecommons.org/licenses/by/3.0/
+kids_06.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/67879.wav,FSD50K,00914 children say words 3.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_07.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/44704.wav,FSD50K,"YOU READY, HERE WE GO 01.wav",http://creativecommons.org/licenses/by/3.0/
+kids_08.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92953.wav,FSD50K,nose.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_09.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/99.wav,FSD50K,manzana_exterior.wav,http://creativecommons.org/licenses/by/3.0/
+kids_10.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/320059.wav,FSD50K,A cage full of budgies,http://creativecommons.org/publicdomain/zero/1.0/
+kids_11.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/277007.wav,FSD50K,16 Pere i el llop.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_12.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/330844.wav,FSD50K,one b.wav,http://creativecommons.org/licenses/by/3.0/
+kids_13.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92937.wav,FSD50K,grandpa.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_14.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92949.wav,FSD50K,moon.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_15.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/81774.wav,FSD50K,Midnight Conspiracy (girl to scary man#2) 32Bit.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_16.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/80398.wav,FSD50K,Applause.wav,http://creativecommons.org/licenses/by/3.0/
+kids_17.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/77413.wav,FSD50K,child-16.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_18.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/257204.wav,FSD50K,Niñas chinas - María José (idRhh036),http://creativecommons.org/licenses/by-nc/3.0/
+kids_19.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/45125.wav,FSD50K,FH Fanny  ABC.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_20.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/190033.wav,FSD50K,Writing checkmark with pen,http://creativecommons.org/publicdomain/zero/1.0/
+kids_21.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/277004.wav,FSD50K,03 Pere i el llop.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_22.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/18274.wav,FSD50K,ahh.aif,http://creativecommons.org/licenses/by/3.0/
+kids_23.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/396985.wav,FSD50K,Train over head 2.MP3,http://creativecommons.org/publicdomain/zero/1.0/
+kids_24.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92951.wav,FSD50K,mum.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_25.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/77409.wav,FSD50K,child-12.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_26.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92956.wav,FSD50K,porridge.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_27.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92922.wav,FSD50K,car.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_28.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/77416.wav,FSD50K,child-19.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_29.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92943.wav,FSD50K,juice.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_30.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/115523.wav,FSD50K,compilation 01.wav,http://creativecommons.org/licenses/by/3.0/
+kids_31.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/53984.wav,FSD50K,FH.TeQuiero.wav,http://creativecommons.org/licenses/by-nc/3.0/
+kids_32.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/257006.wav,FSD50K,Niños con peonzas (idRfr011),http://creativecommons.org/licenses/by-nc/3.0/
+kids_33.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/350733.wav,FSD50K,Dry_leaves_and_parasol_creaks_06_and_child_speak.wav,http://creativecommons.org/licenses/by/3.0/
+kids_34.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92934.wav,FSD50K,elephant.aif,http://creativecommons.org/licenses/by-nc/3.0/
+kids_35.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/416664.wav,FSD50K,Baby Gibberish 1.wav,http://creativecommons.org/publicdomain/zero/1.0/
+kids_36.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/60162.wav,FSD50K,kids_soccer_practice3.mp3,http://creativecommons.org/licenses/by/3.0/
+kids_37.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/257009.wav,FSD50K,Niños con peonzas (idRfr013),http://creativecommons.org/licenses/by-nc/3.0/
+kids_38.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/365634.wav,FSD50K,Gun Pew Pew Two,http://creativecommons.org/publicdomain/zero/1.0/
+kids_39.wav,kids,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/50497.wav,FSD50K,field-recording.ao.intro.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_00.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/117337.wav,FSD50K,hearty laugh.wav,http://creativecommons.org/licenses/sampling+/1.0/
+laughter_01.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/343933.wav,FSD50K,pinkielaugh2.wav,http://creativecommons.org/publicdomain/zero/1.0/
+laughter_02.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/25794.wav,FSD50K,Freak Laughing.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_03.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/219450.wav,FSD50K,Crowd laugh.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_04.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/95814.wav,FSD50K,20100424.afterdinner.bolero.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_05.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/132814.wav,FSD50K,evil laugh-21.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_06.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/235101.wav,FSD50K,laugh3.wav,http://creativecommons.org/publicdomain/zero/1.0/
+laughter_07.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/337632.wav,FSD50K,Female vocal pack 1,http://creativecommons.org/licenses/by/3.0/
+laughter_08.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/431610.wav,FSD50K,Laugh.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_09.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/177143.wav,FSD50K,Awkward Laugh 01.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_10.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/381958.wav,FSD50K,laungh female.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_11.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/46962.wav,FSD50K,baby_voice5.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_12.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/77442.wav,FSD50K,baby15.wav,http://creativecommons.org/licenses/by-nc/3.0/
+laughter_13.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/166049.wav,FSD50K,group laugh5.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_14.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/152904.wav,FSD50K,Female_short_laugh_01.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_15.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219784.wav,FSD50K,Good vs Evil,http://creativecommons.org/publicdomain/zero/1.0/
+laughter_16.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/60782.wav,FSD50K,Laugh 9.mp3,http://creativecommons.org/licenses/by/3.0/
+laughter_17.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/95816.wav,FSD50K,20100424.afterdinner.tango.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_18.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/233617.wav,FSD50K,Laughing edit.wav,http://creativecommons.org/licenses/by-nc/3.0/
+laughter_19.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/156641.wav,FSD50K,Drag Run #7.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_20.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/262974.wav,FSD50K,Audience_Laughing_Applause07.wav,http://creativecommons.org/publicdomain/zero/1.0/
+laughter_21.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/60785.wav,FSD50K,Laugh with applause.mp3,http://creativecommons.org/licenses/by/3.0/
+laughter_22.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/239576.wav,FSD50K,Long Laugh 1,http://creativecommons.org/licenses/by/3.0/
+laughter_23.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/199563.wav,FSD50K,DM625582.mp3,http://creativecommons.org/licenses/by-nc/3.0/
+laughter_24.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/318828.wav,FSD50K,short_insane_laugh.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+laughter_25.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/266004.wav,FSD50K,Trying to be Sexy.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_26.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/219110.wav,FSD50K,Evil Laugh.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_27.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/253526.wav,FSD50K,Evil Laugh 10.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_28.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/386603.wav,FSD50K,baby short laugh3.wav,http://creativecommons.org/licenses/by-nc/3.0/
+laughter_29.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/345999.wav,FSD50K,Jing Laughing.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+laughter_30.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/223525.wav,FSD50K,scary_laugh.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_31.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/364915.wav,FSD50K,MALLINSON_Sophie_2016_2017_evilLaughter.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_32.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/386591.wav,FSD50K,2 yrs old boy laugh short3.wav,http://creativecommons.org/licenses/by-nc/3.0/
+laughter_33.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/405613.wav,FSD50K,Male Dark/Evil Chuckle,http://creativecommons.org/publicdomain/zero/1.0/
+laughter_34.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/350619.wav,FSD50K,girlGiggle_B.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_35.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/407459.wav,FSD50K,Awkward Female laugh.wav,http://creativecommons.org/licenses/by-nc/3.0/
+laughter_36.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/120756.wav,FSD50K,Maniacal Laugh 1.wav,http://creativecommons.org/licenses/by/3.0/
+laughter_37.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/69614.wav,FSD50K,00967 woman laugh 23 clown.wav,http://creativecommons.org/licenses/by-nc/3.0/
+laughter_38.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/60793.wav,FSD50K,Laugh 1.mp3,http://creativecommons.org/licenses/by/3.0/
+laughter_39.wav,laughter,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/60799.wav,FSD50K,Laugh 15.mp3,http://creativecommons.org/licenses/by/3.0/
+crying_00.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/243661.wav,FSD50K,Plor directe.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_01.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/179403.wav,FSD50K,מבכי לדיבור. בעגלה בחדר מדרגות. בת 3.5 חודשים.3gp.mp3,http://creativecommons.org/licenses/by/3.0/
+crying_02.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/14265.wav,FSD50K,babycrygrunts.wav,http://creativecommons.org/licenses/sampling+/1.0/
+crying_03.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/80477.wav,FSD50K,bebe_27_Iz.aif,http://creativecommons.org/licenses/by/3.0/
+crying_04.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/335233.wav,FSD50K,NYC ambient subway journey crying baby.wav,http://creativecommons.org/licenses/by/3.0/
+crying_05.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/86240.wav,FSD50K,01420 rude baby girl 2.wav,http://creativecommons.org/licenses/by-nc/3.0/
+crying_06.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/59454.wav,FSD50K,Lena-cry02.flac,http://creativecommons.org/licenses/by/3.0/
+crying_07.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/59579.wav,FSD50K,babycrying2.mp3,http://creativecommons.org/licenses/by/3.0/
+crying_08.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/143919.wav,FSD50K,Asher.aif,http://creativecommons.org/publicdomain/zero/1.0/
+crying_09.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/246309.wav,FSD50K,Sadness,http://creativecommons.org/licenses/by/3.0/
+crying_10.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/419421.wav,FSD50K,7-14-Crying.wav,http://creativecommons.org/licenses/by-nc/3.0/
+crying_11.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/390658.wav,FSD50K,lugnie_charlotte_2016_2017_AliensAndBaby.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_12.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/59578.wav,FSD50K,babycrying.mp3,http://creativecommons.org/licenses/by/3.0/
+crying_13.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/408740.wav,FSD50K,Crying.wav,http://creativecommons.org/licenses/by-nc/3.0/
+crying_14.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/240372.wav,FSD50K,baby cry.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+crying_15.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/242911.wav,FSD50K,pathetic crying.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_16.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/151081.wav,FSD50K,01 baby crying winding down.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_17.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/264842.wav,FSD50K,Sad Family Trapped at Sea World,http://creativecommons.org/licenses/by/3.0/
+crying_18.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/332162.wav,FSD50K,babyshouting.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_19.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/402814.wav,FSD50K,baby cry short 001 170829_1221.wav,http://creativecommons.org/licenses/by/3.0/
+crying_20.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/34874.wav,FSD50K,Fussy baby.wav,http://creativecommons.org/licenses/sampling+/1.0/
+crying_21.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/319019.wav,FSD50K,cry.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_22.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/326882.wav,FSD50K,Scared/crying: I was so scared,http://creativecommons.org/licenses/by/3.0/
+crying_23.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/271602.wav,FSD50K,namida2.wav,http://creativecommons.org/licenses/by/3.0/
+crying_24.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/254869.wav,FSD50K,Male crying and weeping,http://creativecommons.org/licenses/by/3.0/
+crying_25.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/13800.wav,FSD50K,babycry01.wav,http://creativecommons.org/licenses/sampling+/1.0/
+crying_26.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/259608.wav,FSD50K,Baby Cry 2.wav,http://creativecommons.org/licenses/by/3.0/
+crying_27.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/259606.wav,FSD50K,Baby Cry.wav,http://creativecommons.org/licenses/by/3.0/
+crying_28.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/407587.wav,FSD50K,Cry.wav,http://creativecommons.org/licenses/by-nc/3.0/
+crying_29.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/254473.wav,FSD50K,marvie_screech3.flac,http://creativecommons.org/licenses/by/3.0/
+crying_30.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/154427.wav,FSD50K,Crying 3.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_31.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/33673.wav,FSD50K,baby_crying_5.wav,http://creativecommons.org/licenses/by/3.0/
+crying_32.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/59453.wav,FSD50K,Lena-cry01.flac,http://creativecommons.org/licenses/by/3.0/
+crying_33.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/22693.wav,FSD50K,baby1.mp3,http://creativecommons.org/licenses/by/3.0/
+crying_34.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/344030.wav,FSD50K,crazy crying.wav,http://creativecommons.org/publicdomain/zero/1.0/
+crying_35.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/391181.wav,FSD50K,newborn baby crying,http://creativecommons.org/publicdomain/zero/1.0/
+crying_36.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/136480.wav,FSD50K,kid crying.wav,http://creativecommons.org/licenses/by/3.0/
+crying_37.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/197718.wav,FSD50K,Neighbour's Baby Crying.flac,http://creativecommons.org/licenses/by/3.0/
+crying_38.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/13802.wav,FSD50K,babycry03.wav,http://creativecommons.org/licenses/sampling+/1.0/
+crying_39.wav,crying,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/69155.wav,FSD50K,0100.wav,http://creativecommons.org/licenses/by-nc/3.0/
+music_00.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/203764.wav,FSD50K,BasBow_c15fx.wav,http://creativecommons.org/licenses/by/3.0/
+music_01.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/116955.wav,FSD50K,Chromatic Harmonica 9.wav,http://creativecommons.org/publicdomain/zero/1.0/
+music_02.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/358308.wav,FSD50K,Cello - Dsharp2 - bad-dynamics-crescendo,http://creativecommons.org/licenses/by/3.0/
+music_03.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/34796.wav,FSD50K,crash_1_bell_2.wav,http://creativecommons.org/licenses/by/3.0/
+music_04.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/358405.wav,FSD50K,Sax Alto - F5,http://creativecommons.org/licenses/by/3.0/
+music_05.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/183062.wav,FSD50K,"GtrClass-02f,1s(66)~v03.wav",http://creativecommons.org/licenses/by/3.0/
+music_06.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/222341.wav,FSD50K,xiaoluo_45,http://creativecommons.org/licenses/by/3.0/
+music_07.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/23585.wav,FSD50K,GONG6.aif,http://creativecommons.org/licenses/by-nc/3.0/
+music_08.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/64699.wav,FSD50K,Bajos_7.wav,http://creativecommons.org/licenses/sampling+/1.0/
+music_09.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/324201.wav,FSD50K,B.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+music_10.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/138787.wav,FSD50K,ChH18x20-1-BlC-v14.wav,http://creativecommons.org/licenses/by/3.0/
+music_11.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/154252.wav,FSD50K,Transverse-Flute D-5 Tenuto Vibrato,http://creativecommons.org/licenses/by-nc/3.0/
+music_12.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/13441.wav,FSD50K,041.wav,http://creativecommons.org/publicdomain/zero/1.0/
+music_13.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/275273.wav,FSD50K,Didg Drone 8.wav,http://creativecommons.org/publicdomain/zero/1.0/
+music_14.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/189620.wav,FSD50K,Kick+Sn1250bpm.wav,http://creativecommons.org/licenses/by/3.0/
+music_15.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/354489.wav,FSD50K,Flute - E5 - bad-timbre,http://creativecommons.org/licenses/by/3.0/
+music_16.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/427441.wav,FSD50K,Clouds.wav,http://creativecommons.org/publicdomain/zero/1.0/
+music_17.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/352884.wav,FSD50K,06829 tabla up completed.wav,http://creativecommons.org/licenses/by-nc/3.0/
+music_18.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/73404.wav,FSD50K,groove loop 6.mp3,http://creativecommons.org/licenses/by/3.0/
+music_19.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/28678.wav,FSD50K,57929_Indu-Scratch.wav,http://creativecommons.org/publicdomain/zero/1.0/
+music_20.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/154255.wav,FSD50K,Transverse-Flute F-5 Tenuto Vibrato,http://creativecommons.org/licenses/by-nc/3.0/
+music_21.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/5175.wav,FSD50K,Rhythmmakerloop 125 bpm-29.wav,http://creativecommons.org/licenses/by/3.0/
+music_22.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/214299.wav,FSD50K,HarmonicaA5.wav,http://creativecommons.org/publicdomain/zero/1.0/
+music_23.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/55952.wav,FSD50K,violin arco vib G3.aif,http://creativecommons.org/publicdomain/zero/1.0/
+music_24.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/40261.wav,FSD50K,Basse 12.wav,http://creativecommons.org/licenses/by/3.0/
+music_25.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/359751.wav,FSD50K,Sax Soprano - F#5 - bad-dynamics bad-timbre,http://creativecommons.org/licenses/by/3.0/
+music_26.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/246763.wav,FSD50K,Cello - C2 - other,http://creativecommons.org/licenses/by/3.0/
+music_27.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/170449.wav,FSD50K,MorfedUp Loop.wav,http://creativecommons.org/licenses/by/3.0/
+music_28.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/248957.wav,FSD50K,"Clarinet - D5 - bad-attack-air",http://creativecommons.org/licenses/by/3.0/
+music_29.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/358827.wav,FSD50K,Sax Alto - G minor,http://creativecommons.org/licenses/by/3.0/
+music_30.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/137443.wav,FSD50K,HH13inKZ-EHO~v10.wav,http://creativecommons.org/licenses/by/3.0/
+music_31.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/354346.wav,FSD50K,Flute - G5 - bad-richness,http://creativecommons.org/licenses/by/3.0/
+music_32.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/355256.wav,FSD50K,Oboe - C6 - bad-dynamics-bad-timbre-bad-pitch,http://creativecommons.org/licenses/by/3.0/
+music_33.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/137668.wav,FSD50K,HH13inKZ-BwHO~v07.wav,http://creativecommons.org/licenses/by/3.0/
+music_34.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/383688.wav,FSD50K,Standup_Bass_Normal_F#4.wav,http://creativecommons.org/publicdomain/zero/1.0/
+music_35.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/374118.wav,FSD50K,Trumpet - staccato - A5 (Sum_SHTrumpet_stac_A4_v3_rr2.wav),http://creativecommons.org/publicdomain/zero/1.0/
+music_36.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/128800.wav,FSD50K,Chord 14,http://creativecommons.org/licenses/by/3.0/
+music_37.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/40433.wav,FSD50K,Guitare3 31.wav,http://creativecommons.org/licenses/by/3.0/
+music_38.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/138702.wav,FSD50K,ChH18x20-1-EHO~v06.wav,http://creativecommons.org/licenses/by/3.0/
+music_39.wav,music,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/266005.wav,FSD50K,Electric piano chilled melody,http://creativecommons.org/licenses/by/3.0/
+dishes_00.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/165431.wav,FSD50K,frying haloumis.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_01.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/97525.wav,FSD50K,Pot27.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_02.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/80111.wav,FSD50K,pans 02.aif,http://creativecommons.org/licenses/by/3.0/
+dishes_03.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/21765.wav,FSD50K,doing.the.dishes.cover.pot.wav,http://creativecommons.org/licenses/by-nc/3.0/
+dishes_04.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/234607.wav,FSD50K,Knife Hitting Radiator 2.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_05.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/412382.wav,FSD50K,dog_food_in_bowl.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_06.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/12870.wav,FSD50K,ratter - 01.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_07.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/427008.wav,FSD50K,01-MovimientoPlatos.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_08.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/67304.wav,FSD50K,azraCupSong.WAV,http://creativecommons.org/licenses/by/3.0/
+dishes_09.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/12868.wav,FSD50K,pock - 01.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_10.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/157156.wav,FSD50K,Deckel_Med_3.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_11.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/267003.wav,FSD50K,BigSpoon6.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_12.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/212634.wav,FSD50K,putting_plate1.mp3,http://creativecommons.org/licenses/by/3.0/
+dishes_13.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/82262.wav,FSD50K,16 Spoon in Coffee Cup.aif,http://creativecommons.org/licenses/by-nc/3.0/
+dishes_14.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/389685.wav,FSD50K,Tea Pot Lid; Opening.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_15.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/82090.wav,FSD50K,Sizzle Stir Fry.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_16.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/331646.wav,FSD50K,Bottle hitting a table,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_17.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/90381.wav,FSD50K,glock1.wav,http://creativecommons.org/licenses/by-nc/3.0/
+dishes_18.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/214850.wav,FSD50K,coffeeCupAndSpoon_01.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_19.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/80131.wav,FSD50K,pots n pans 13.aif,http://creativecommons.org/licenses/by/3.0/
+dishes_20.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/209004.wav,FSD50K,Cutlery Clatter 2,http://creativecommons.org/licenses/by/3.0/
+dishes_21.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/68715.wav,FSD50K,PlatesInPress.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_22.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/88833.wav,FSD50K,gps10.aif,http://creativecommons.org/licenses/by/3.0/
+dishes_23.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/269337.wav,FSD50K,Stirring Ice,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_24.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/370876.wav,FSD50K,Dishes done.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_25.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/93035.wav,FSD50K,claves_8-4.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_26.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/272022.wav,FSD50K,Cup set Down,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_27.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/46059.wav,FSD50K,coin_rolling_on_plate.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_28.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/266990.wav,FSD50K,BigFork6.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_29.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/71811.wav,FSD50K,platos 4.aif,http://creativecommons.org/licenses/by/3.0/
+dishes_30.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/85806.wav,FSD50K,Dishes 1.aif,http://creativecommons.org/licenses/by/3.0/
+dishes_31.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/33926.wav,FSD50K,lid09.wav,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_32.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/50118.wav,FSD50K,tea_cup07-rattle+spin.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_33.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/80125.wav,FSD50K,pots n pans 07.aif,http://creativecommons.org/licenses/by/3.0/
+dishes_34.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/221788.wav,FSD50K,Tin Pot Hit 2.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_35.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/81736.wav,FSD50K,bowl 01.wav,http://creativecommons.org/licenses/by/3.0/
+dishes_36.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/82044.wav,FSD50K,Cozinhar2.wav,http://creativecommons.org/licenses/sampling+/1.0/
+dishes_37.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/88834.wav,FSD50K,gps11.aif,http://creativecommons.org/licenses/by/3.0/
+dishes_38.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/325366.wav,FSD50K,Sizzle Mhh.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+dishes_39.wav,dishes,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/68736.wav,FSD50K,TwoPlatesClashing.wav,http://creativecommons.org/licenses/by/3.0/
+door_00.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/370732.wav,FSD50K,door_rattle_04.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+door_01.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/145420.wav,FSD50K,Door - Heartbeat 2,http://creativecommons.org/licenses/by/3.0/
+door_02.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/190023.wav,FSD50K,Hit on wood - 7,http://creativecommons.org/licenses/by/3.0/
+door_03.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/241830.wav,FSD50K,Door Closing.wav,http://creativecommons.org/licenses/by/3.0/
+door_04.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/117089.wav,FSD50K,car_door_close.wav,http://creativecommons.org/licenses/by/3.0/
+door_05.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/341191.wav,FSD50K,elevator door open 7b,http://creativecommons.org/publicdomain/zero/1.0/
+door_06.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/50857.wav,FSD50K,Doorcreak.wav,http://creativecommons.org/licenses/by/3.0/
+door_07.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/79181.wav,FSD50K,door clicking shut mem aud.wav,http://creativecommons.org/licenses/sampling+/1.0/
+door_08.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/421477.wav,FSD50K,Bathroom door shut inside.flac,http://creativecommons.org/publicdomain/zero/1.0/
+door_09.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/90349.wav,FSD50K,20100213.coming.out.wav,http://creativecommons.org/licenses/by/3.0/
+door_10.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/204491.wav,FSD50K,Someone is knockin on my door.mp3,http://creativecommons.org/licenses/by-nc/3.0/
+door_11.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/340034.wav,FSD50K,Automatic Sliding Door Opening and Closing,http://creativecommons.org/licenses/by/3.0/
+door_12.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/347401.wav,FSD50K,door hit.wav,http://creativecommons.org/licenses/by-nc/3.0/
+door_13.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/198871.wav,FSD50K,Door Closing,http://creativecommons.org/licenses/by/3.0/
+door_14.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/324508.wav,FSD50K,Door open close int flat hard 2.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_15.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/79182.wav,FSD50K,door clicking shut.wav,http://creativecommons.org/licenses/sampling+/1.0/
+door_16.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/428164.wav,FSD50K,Knocking on a door.wav,http://creativecommons.org/licenses/by/3.0/
+door_17.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/265024.wav,FSD50K,refrigerator door opening and closing.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_18.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/324663.wav,FSD50K,MAIORE_Cédric_2015_2016_doorVibrations.wav,http://creativecommons.org/licenses/by/3.0/
+door_19.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/154378.wav,FSD50K,door knock.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_20.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/251543.wav,FSD50K,R05_0009.mp3,http://creativecommons.org/licenses/by/3.0/
+door_21.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/24248.wav,FSD50K,cupboard creak 7.flac,http://creativecommons.org/licenses/by/3.0/
+door_22.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/151997.wav,FSD50K,Door-Wooden-Squeak-0006.wav,http://creativecommons.org/licenses/by/3.0/
+door_23.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/213392.wav,FSD50K,LargeWoodDoorCloseScrape.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_24.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/153231.wav,FSD50K,Closing door office.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_25.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/332853.wav,FSD50K,"Pakettiauto, auton ovi, liukuovi / Sliding door of a van, car, open and close, exterior, Toyota Hiace, a 1990 model",http://creativecommons.org/licenses/by/3.0/
+door_26.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/374.wav,FSD50K,frontdoor-lock.wav,http://creativecommons.org/licenses/by/3.0/
+door_27.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/98972.wav,FSD50K,Door Natural Reverb.aif,http://creativecommons.org/licenses/by/3.0/
+door_28.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/343388.wav,FSD50K,"Household door close, INT.wav",http://creativecommons.org/publicdomain/zero/1.0/
+door_29.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/388270.wav,FSD50K,Knocking on a window on the door.wav,http://creativecommons.org/licenses/by/3.0/
+door_30.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/422640.wav,FSD50K,SFX Event: Door Bang One,http://creativecommons.org/publicdomain/zero/1.0/
+door_31.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/24637.wav,FSD50K,20061030.car.door.bin.flac,http://creativecommons.org/licenses/by/3.0/
+door_32.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/422675.wav,FSD50K,Plastic Door Close.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_33.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/366236.wav,FSD50K,Knocking Wood(THREE TYPES).wav,http://creativecommons.org/licenses/by-nc/3.0/
+door_34.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/89141.wav,FSD50K,PixelDoorSlam8.wav,http://creativecommons.org/licenses/by-nc/3.0/
+door_35.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/82421.wav,FSD50K,Knocking at door.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_36.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/197866.wav,FSD50K,Knife in wooden knife holder.WAV,http://creativecommons.org/publicdomain/zero/1.0/
+door_37.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/164571.wav,FSD50K,Door impact 9.wav,http://creativecommons.org/publicdomain/zero/1.0/
+door_38.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/390973.wav,FSD50K,Door_Open_Shut_Creak_Wide.wav,http://creativecommons.org/licenses/by/3.0/
+door_39.wav,door,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/11582.wav,FSD50K,freezer close.WAV,http://creativecommons.org/publicdomain/zero/1.0/
+phone_00.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/406231.wav,FSD50K,Rotary 1 through 6_near_mono.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_01.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/3660.wav,FSD50K,SYKOFONF.aif,http://creativecommons.org/licenses/by/3.0/
+phone_02.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/351542.wav,FSD50K,Alert1,http://creativecommons.org/licenses/by/3.0/
+phone_03.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/334947.wav,FSD50K,008_House_TelephoneDialing.wav,http://creativecommons.org/licenses/by/3.0/
+phone_04.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/66288.wav,FSD50K,keypad_#.wav,http://creativecommons.org/licenses/by/3.0/
+phone_05.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/432689.wav,FSD50K,Old fashioned phone ringing,http://creativecommons.org/publicdomain/zero/1.0/
+phone_06.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/169958.wav,FSD50K,SmallOfficeAmbiance.mp3,http://creativecommons.org/licenses/by-nc/3.0/
+phone_07.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/71234.wav,FSD50K,Phone vibrate-GAIN_02.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_08.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/164036.wav,FSD50K,fetap-ring.wav,http://creativecommons.org/licenses/by-nc/3.0/
+phone_09.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/32219.wav,FSD50K,13_Mobile_03.wav,http://creativecommons.org/licenses/sampling+/1.0/
+phone_10.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/197223.wav,FSD50K,kmntone3.mp3,http://creativecommons.org/licenses/by/3.0/
+phone_11.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/117571.wav,FSD50K,26-RA2.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+phone_12.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/426615.wav,FSD50K,Cell Phone Vibrations_1.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_13.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/384009.wav,FSD50K,12/09/2016 found tape part 5,http://creativecommons.org/licenses/by/3.0/
+phone_14.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/167553.wav,FSD50K,19 ASCEND.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+phone_15.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/167544.wav,FSD50K,14 SUSPENSE 8VA.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+phone_16.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/95739.wav,FSD50K,phone dial.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_17.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/342166.wav,FSD50K,Telephone ring wet.wav,http://creativecommons.org/licenses/by/3.0/
+phone_18.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/171679.wav,FSD50K,more phoney phone tone.wav,http://creativecommons.org/licenses/by-nc/3.0/
+phone_19.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/163562.wav,FSD50K,ring tone  cbn2 b1 93.wav,http://creativecommons.org/licenses/by-nc/3.0/
+phone_20.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/153255.wav,FSD50K,STE-011 Telephone Take and leave.wav,http://creativecommons.org/licenses/by/3.0/
+phone_21.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/220716.wav,FSD50K,KeyPad.wav,http://creativecommons.org/licenses/by/3.0/
+phone_22.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/369841.wav,FSD50K,"Cell phone vibrate, in hand with loose grip.wav",http://creativecommons.org/publicdomain/zero/1.0/
+phone_23.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/345699.wav,FSD50K,"Puhelin, valintaääni / Telephone, key pad set, dial tone from the receiver, line open",http://creativecommons.org/licenses/by/3.0/
+phone_24.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/36896.wav,FSD50K,bt three tone.wav,http://creativecommons.org/licenses/by/3.0/
+phone_25.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/90189.wav,FSD50K,Busy.wav,http://creativecommons.org/licenses/sampling+/1.0/
+phone_26.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/79147.wav,FSD50K,Texting.wav,http://creativecommons.org/licenses/by/3.0/
+phone_27.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/250096.wav,FSD50K,Phone Dong,http://creativecommons.org/publicdomain/zero/1.0/
+phone_28.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/66290.wav,FSD50K,keypad_1.wav,http://creativecommons.org/licenses/by/3.0/
+phone_29.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/386782.wav,FSD50K,Intergalactic alarm for smartphone.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+phone_30.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/80345.wav,FSD50K,broken_dial_tone.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_31.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/108536.wav,FSD50K,Phone Ring X2.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_32.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/197224.wav,FSD50K,kmntone2.mp3,http://creativecommons.org/licenses/by/3.0/
+phone_33.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/426548.wav,FSD50K,Landline Phone Button Song,http://creativecommons.org/licenses/by-nc/3.0/
+phone_34.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/352661.wav,FSD50K,Complete Chime,http://creativecommons.org/licenses/by/3.0/
+phone_35.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/117565.wav,FSD50K,20-RA2.mp3,http://creativecommons.org/publicdomain/zero/1.0/
+phone_36.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/265083.wav,FSD50K,three.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_37.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/223183.wav,FSD50K,"Cellphone,Buzz,Vibrate,Double,Fast,Hand.wav",http://creativecommons.org/licenses/by/3.0/
+phone_38.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/351711.wav,FSD50K,Hear Me Ringtone 001.wav,http://creativecommons.org/publicdomain/zero/1.0/
+phone_39.wav,phone,https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/92975.wav,FSD50K,ring-ring.flac,http://creativecommons.org/licenses/sampling+/1.0/
+clock_alarm_00.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-13613-A-37.wav,ESC-50,1-13613-A-37.wav,CC BY-NC
+clock_alarm_01.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-14262-A-37.wav,ESC-50,1-14262-A-37.wav,CC BY-NC
+clock_alarm_02.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-34853-A-37.wav,ESC-50,1-34853-A-37.wav,CC BY-NC
+clock_alarm_03.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-67033-A-37.wav,ESC-50,1-67033-A-37.wav,CC BY-NC
+clock_alarm_04.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-72195-A-37.wav,ESC-50,1-72195-A-37.wav,CC BY-NC
+clock_alarm_05.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-72195-B-37.wav,ESC-50,1-72195-B-37.wav,CC BY-NC
+clock_alarm_06.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-74517-A-37.wav,ESC-50,1-74517-A-37.wav,CC BY-NC
+clock_alarm_07.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-96890-A-37.wav,ESC-50,1-96890-A-37.wav,CC BY-NC
+clock_alarm_08.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-102435-A-37.wav,ESC-50,2-102435-A-37.wav,CC BY-NC
+clock_alarm_09.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-104475-A-37.wav,ESC-50,2-104475-A-37.wav,CC BY-NC
+clock_alarm_10.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-104476-A-37.wav,ESC-50,2-104476-A-37.wav,CC BY-NC
+clock_alarm_11.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-117116-A-37.wav,ESC-50,2-117116-A-37.wav,CC BY-NC
+clock_alarm_12.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-78562-A-37.wav,ESC-50,2-78562-A-37.wav,CC BY-NC
+clock_alarm_13.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-78562-B-37.wav,ESC-50,2-78562-B-37.wav,CC BY-NC
+clock_alarm_14.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-89516-A-37.wav,ESC-50,2-89516-A-37.wav,CC BY-NC
+clock_alarm_15.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-96063-A-37.wav,ESC-50,2-96063-A-37.wav,CC BY-NC
+clock_alarm_16.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-117793-A-37.wav,ESC-50,3-117793-A-37.wav,CC BY-NC
+clock_alarm_17.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-117883-A-37.wav,ESC-50,3-117883-A-37.wav,CC BY-NC
+clock_alarm_18.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-120526-A-37.wav,ESC-50,3-120526-A-37.wav,CC BY-NC
+clock_alarm_19.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-120526-B-37.wav,ESC-50,3-120526-B-37.wav,CC BY-NC
+clock_alarm_20.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-131943-A-37.wav,ESC-50,3-131943-A-37.wav,CC BY-NC
+clock_alarm_21.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-132340-A-37.wav,ESC-50,3-132340-A-37.wav,CC BY-NC
+clock_alarm_22.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-139958-A-37.wav,ESC-50,3-139958-A-37.wav,CC BY-NC
+clock_alarm_23.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-148297-A-37.wav,ESC-50,3-148297-A-37.wav,CC BY-NC
+clock_alarm_24.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-151242-A-37.wav,ESC-50,4-151242-A-37.wav,CC BY-NC
+clock_alarm_25.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-169508-A-37.wav,ESC-50,4-169508-A-37.wav,CC BY-NC
+clock_alarm_26.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-172366-A-37.wav,ESC-50,4-172366-A-37.wav,CC BY-NC
+clock_alarm_27.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-189332-A-37.wav,ESC-50,4-189332-A-37.wav,CC BY-NC
+clock_alarm_28.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-198841-A-37.wav,ESC-50,4-198841-A-37.wav,CC BY-NC
+clock_alarm_29.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-204684-A-37.wav,ESC-50,4-204684-A-37.wav,CC BY-NC
+clock_alarm_30.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-209536-A-37.wav,ESC-50,4-209536-A-37.wav,CC BY-NC
+clock_alarm_31.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/4-209698-A-37.wav,ESC-50,4-209698-A-37.wav,CC BY-NC
+clock_alarm_32.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-210612-A-37.wav,ESC-50,5-210612-A-37.wav,CC BY-NC
+clock_alarm_33.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-211408-A-37.wav,ESC-50,5-211408-A-37.wav,CC BY-NC
+clock_alarm_34.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-219242-A-37.wav,ESC-50,5-219242-A-37.wav,CC BY-NC
+clock_alarm_35.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-219242-B-37.wav,ESC-50,5-219242-B-37.wav,CC BY-NC
+clock_alarm_36.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-223176-A-37.wav,ESC-50,5-223176-A-37.wav,CC BY-NC
+clock_alarm_37.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-233645-A-37.wav,ESC-50,5-233645-A-37.wav,CC BY-NC
+clock_alarm_38.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-234247-A-37.wav,ESC-50,5-234247-A-37.wav,CC BY-NC
+clock_alarm_39.wav,clock_alarm,https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-250629-A-37.wav,ESC-50,5-250629-A-37.wav,CC BY-NC
